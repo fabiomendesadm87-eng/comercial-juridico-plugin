@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "comercial-juridico-marketplace": {
+      "source": { "source": "github", "repo": "fabiomendesadm87-eng/comercial-juridico-plugin" }
+    }
+  },
+  "enabledPlugins": {
+    "comercial-juridico@comercial-juridico-marketplace": true
+  }
+}

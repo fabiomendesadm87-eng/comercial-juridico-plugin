@@ -2,7 +2,7 @@
 
 ## Instalar no Claude Code
 ```
-/plugin marketplace add <caminho-desta-pasta ou usuario/repositorio-no-GitHub>
+/plugin marketplace add fabiomendesadm87-eng/comercial-juridico-plugin
 /plugin install comercial-juridico@comercial-juridico-marketplace
 ```
 Para que as skills de arquivo funcionem, instale também as skills oficiais:

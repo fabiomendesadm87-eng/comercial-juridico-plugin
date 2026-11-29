@@ -20,6 +20,6 @@ As skills de arquivo (xlsx, docx, pptx, pdf) do repositório anthropics/skills s
 
 ## Instalação
 ```
-/plugin marketplace add <usuario>/<repositorio>
+/plugin marketplace add fabiomendesadm87-eng/comercial-juridico-plugin
 /plugin install comercial-juridico@comercial-juridico-marketplace
 ```
