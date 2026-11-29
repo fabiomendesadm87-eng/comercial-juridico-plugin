@@ -1,0 +1,13 @@
+{
+  "name": "comercial-juridico-marketplace",
+  "owner": { "name": "Coordenação Comercial" },
+  "metadata": { "description": "Plugins para gestão comercial de escritórios de advocacia trabalhista e previdenciária" },
+  "plugins": [
+    {
+      "name": "comercial-juridico",
+      "source": "./plugins/comercial-juridico",
+      "description": "Skills de coordenação comercial para escritório trabalhista e previdenciário: triagem de leads, propostas e contratos de honorários, funil em Excel, follow-up, cobrança, reativação, relatórios aos sócios e marketing dentro das regras da OAB.",
+      "version": "1.0.0"
+    }
+  ]
+}
